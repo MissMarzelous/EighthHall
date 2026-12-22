@@ -1,7 +1,7 @@
 # Eighth Hall - Algorithmic Reverb
 
 **A stereo algorithmic reverb plugin (VST3 / AU / LV2 / Standalone) for Windows, macOS and Linux, built in C++20 with JUCE.**
-The reverb engine is written from scratch: an 8-line feedback delay network (hence the name) with
+The reverb engine is made with an 8-line feedback delay network (hence the name) with
 modulated, interpolated delays, frequency-dependent damping and exact RT60 control.
 
 ![Eighth Hall screenshot](docs/images/screenshot.png)
